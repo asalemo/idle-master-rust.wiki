@@ -1,0 +1,30 @@
+[Accueil](https://github.com/asalemo/idle-master-rust/wiki/Accueil) · [English](https://github.com/asalemo/idle-master-rust/wiki/Rotation)
+
+# Tester les cartes et la rotation
+
+## Vérifier les cartes et la rotation
+
+1. Dans **Réglages**, vérifiez que **Vérifier les nouvelles cartes dans l’inventaire** est activé. Cette option est active par défaut. Les notifications et l’historique sont facultatifs. Revenez à la bibliothèque et choisissez deux jeux non privés. Notez le nombre de cartes restantes sur chaque badge.
+2. Réglez la rotation sur **3 min**. Pendant la vérification des compteurs, la bibliothèque provisoire permet la recherche et la consultation. Attendez la sélection finale pour lancer le passage. **Diagnostics** distingue les badges des soldes d’été et d’hiver 2024 des compteurs de jeux absents, vides ou non reconnus.
+3. Dans **Statistiques**, comparez les baisses de compteur aux **Cartes vues dans l’inventaire**. Le moteur prend une référence en mémoire au début du passage. Après une baisse, il recherche les nouvelles cartes du même jeu. Un achat ou un échange simultané peut aussi ajouter une carte. Évitez les deux pendant le test. En cas de réponse incomplète, de retard ou d’indisponibilité, vérifiez directement l’inventaire. L’application ne confirme jamais une réception sur la seule baisse du compteur.
+4. Après 180 secondes actives sans changement, **Diagnostics** doit indiquer la rotation. Une baisse remet le délai à zéro. Une pause suspend le chronomètre. L’estimation de durée utilise les deux dernières heures actives et demande au moins trois baisses dans cette période.
+5. Notez le jeu, les compteurs avant et après, les nouvelles cartes visibles dans Steam, l’heure de rotation et le jeu suivant. Remettez **1 h** après le test. Une rotation sans carte ne confirme aucune attribution.
+
+**Arrière-plan.** Le bouton de réduction masque la fenêtre après création de l’icône. Utilisez son menu pour rouvrir ou quitter. Relancer le programme réaffiche aussi la fenêtre. Fermer normalement termine le passage. Par défaut, le démarrage à la connexion ouvre uniquement l’application. La reprise à l’ouverture est un choix distinct.
+
+**Données locales.** L’historique facultatif regroupe uniquement les totaux quotidiens confirmés sur cet appareil, tous comptes confondus. Désactivez-le ou utilisez **Effacer l’historique** pour le supprimer. Les journées de plus de 30 jours sont écartées à l’ouverture ou à la prochaine écriture. Les notifications omettent les jeux et le compte. Le système peut les conserver. L’inventaire reste en mémoire pendant le passage.
+
+## Rotation et statistiques
+
+1. Dans **Réglages → Profil de rotation**, **Équilibré** démarre à 60 min. **Grande bibliothèque** commence à 30 min et active le tri par rendement. Après avoir observé une baisse totale d’au moins deux cartes pour ce jeu, le moteur attend deux fois le temps actif moyen par carte, arrondi à la minute supérieure. Il reste entre 30 et 120 min en mode équilibré ou entre 15 et 45 min en grande bibliothèque. **Tranquille** attend 2 h. Modifier le délai choisit le mode fixe. Le bandeau du jeu affiche la limite appliquée.
+2. **Diagnostics** lit le temps de jeu sur le badge en même temps que le compteur. Une durée inchangée sur plusieurs relevés pendant 15 min, ou 65 min pour un affichage à l’heure près, est un indice. Steam peut retarder la mise à jour. Une valeur indisponible ne prouve aucun blocage et ne déclenche pas la rotation.
+3. Pour vérifier le report, sélectionnez un jeu, fixez **3 min** et laissez deux passages se terminer sans baisse. Relancez le même jeu entre les passages. Le jeu reste visible et sort de la sélection pour 24 h. Utilisez **Réessayer maintenant** ou réintégrez-le individuellement. Une baisse remet les tentatives à zéro. Un saut manuel ne compte pas.
+4. **Statistiques** distingue les baisses de compteur des cartes vues dans l’inventaire. Les totaux du jour et de la semaine depuis lundi utilisent l’heure locale et les réceptions observées depuis l’ouverture ou enregistrées sur cet appareil. Le rythme horaire du passage exclut les pauses. **Boosters possibles** liste les jeux non privés dont le compteur vérifié est à zéro. Recherchez un titre ou un AppID. Seul [Steam](https://steamcommunity.com/tradingcards/faq/?l=french) confirme l’éligibilité.
+5. Le **Cache local des badges** est désactivé par défaut. Activez-le puis actualisez deux fois dans les 10 min. Les compteurs individuels réutilisés pour des lignes ambiguës sont indiqués dans Diagnostics. **Vérifier les compteurs**, la reprise automatique et le lancement utilisent des données fraîches. Les AppID, durées, baisses, tentatives et dernier compteur associés à une empreinte de compte restent utilisables 24 h. Les données expirées sont écartées à la lecture. Désactiver le cache efface la copie locale. Sans cache, l’apprentissage et les reports restent en mémoire uniquement.
+6. Pour essayer **Reprendre à l’ouverture**, mémorisez la session Rust et activez la sauvegarde de la file. Après un arrêt manuel, cochez à nouveau la reprise automatique, puis rouvrez l’application. Elle valide le compte et la sélection sauvegardée. Les jeux de cette file passent en premier parmi les 24 vérifications automatiques de compteurs manquants. Les jeux reportés sont écartés. Le nombre affiché indique combien de jeux restent admissibles, dans l’ordre sauvegardé. Si la file est vide, aucun autre jeu de la bibliothèque ne prend leur place. Cliquez sur **Annuler** pendant les 10 s ou laissez démarrer la file. Sans sauvegarde valide, aucun jeu ne démarre. **Arrêter** désactive la reprise automatique.
+
+| Jeu | Badge avant → après | Nouvelles cartes | Durée sans changement | Jeu suivant |
+|---|---|---|---|---|
+| … | … | … | … | … |
+
+[Installation et langue](https://github.com/asalemo/idle-master-rust/wiki/Installer) · [Connexion et confidentialité](https://github.com/asalemo/idle-master-rust/wiki/Connexion) · [Comprendre un blocage](https://github.com/asalemo/idle-master-rust/wiki/Diagnostics-FR)
