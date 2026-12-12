@@ -1,15 +1,13 @@
-[English](https://github.com/asalemo/idle-master-rust/wiki/Home) · [Français](https://github.com/asalemo/idle-master-rust/wiki/Accueil) · [Downloads](https://github.com/asalemo/idle-master-rust/releases)
+[Français](https://github.com/asalemo/idle-master-rust/wiki/Accueil) · [Downloads](https://github.com/asalemo/idle-master-rust/releases)
 
-# Idle Master Rust
+## Getting started
 
-Open Steam, read badges and choose **Select only this game** before starting. To test rotation, select two games and set a fixed three-minute delay.
+[Which download do I need for my computer?](https://github.com/asalemo/idle-master-rust/wiki/Install)
 
-1. [Installation and language](https://github.com/asalemo/idle-master-rust/wiki/Install)
+[How do I sign in and keep my session for next time?](https://github.com/asalemo/idle-master-rust/wiki/Sign-in)
 
-2. [Steam sign-in and privacy](https://github.com/asalemo/idle-master-rust/wiki/Sign-in)
+## While the queue is running
 
-3. [Verify cards and rotation](https://github.com/asalemo/idle-master-rust/wiki/Rotation)
+[How can I check whether a card reached my inventory?](https://github.com/asalemo/idle-master-rust/wiki/Rotation)
 
-4. [Troubleshoot a stalled game](https://github.com/asalemo/idle-master-rust/wiki/Diagnostics)
-
-[Watch the French walkthrough · 25 s](https://github.com/asalemo/idle-master-rust/raw/refs/heads/test/rc5/docs/media/idle-master-fr.mp4)
+[Why is the counter stuck or my game being skipped?](https://github.com/asalemo/idle-master-rust/wiki/Diagnostics)
