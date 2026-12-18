@@ -2,6 +2,8 @@
 
 # Troubleshoot a stalled game
 
+**2.1.0 · [Library audit](https://github.com/asalemo/idle-master-rust/wiki/Library-audit)** — Look up an AppID and find out why a game is missing from the queue.
+
 ## Diagnostics without signing in
 
 Choose **Diagnostics** on the sign-in screen. It checks the bundled files, readability of the local Steam library index and detected active game count. It also shows your rotation delay. **Refresh** repeats these checks without signing in, unlocking a vault or starting a game. Unverified means the information is unavailable.

@@ -4,7 +4,7 @@
 
 ## Installation
 
-On the [2.0.0 release page](https://github.com/asalemo/idle-master-rust/releases/tag/v2.0.0), choose one package for your system. Compare its hash with `SHA256SUMS.txt` using `Get-FileHash` on Windows, `shasum -a 256` on macOS or `sha256sum` on Linux. This build has no verified publisher signature. Follow your system’s security policy.
+On the [2.1.0 release page](https://github.com/asalemo/idle-master-rust/releases/tag/v2.1.0), choose one package for your system. Compare its hash with `SHA256SUMS.txt` using `Get-FileHash` on Windows, `shasum -a 256` on macOS or `sha256sum` on Linux. This build has no verified publisher signature. Follow your system’s security policy.
 
 **Install the application**
 
@@ -28,6 +28,6 @@ Choose any of ten languages using the gear icon. The interface switches immediat
 
 Use **Settings → Updates → Check now**. Automatic checks are off by default. When enabled the app contacts GitHub once per launch after the first successful badge scan, without sending Steam data. The check looks for stable Rust builds for your platform. This build uses manual downloads. Find other prereleases on [GitHub](https://github.com/asalemo/idle-master-rust/releases).
 
-**Linux x64 AppImage.** The host provides GTK 3, WebKitGTK 4.1, D-Bus and OpenSSL 3. Optional storage needs Secret Service. After verification, run `chmod +x IdleMaster-2.0.0-linux-x64.AppImage`, then `./IdleMaster-2.0.0-linux-x64.AppImage`. Without FUSE, append `--appimage-extract-and-run`. Append `--self-test` to check libraries and the offline engine without starting Steam. The Debian 12 and Fedora 44 checks use this command.
+**Linux x64 AppImage.** The host provides GTK 3, WebKitGTK 4.1, D-Bus and OpenSSL 3. Optional storage needs Secret Service. After verification, run `chmod +x IdleMaster-2.1.0-linux-x64.AppImage`, then `./IdleMaster-2.1.0-linux-x64.AppImage`. Without FUSE, append `--appimage-extract-and-run`. Append `--self-test` to check libraries and the offline engine without starting Steam. The Debian 12 and Fedora 44 checks use this command.
 
 [Steam sign-in and privacy](https://github.com/asalemo/idle-master-rust/wiki/Sign-in) · [Verify cards and rotation](https://github.com/asalemo/idle-master-rust/wiki/Rotation) · [Troubleshoot a stalled game](https://github.com/asalemo/idle-master-rust/wiki/Diagnostics)

@@ -2,6 +2,8 @@
 
 # Comprendre un blocage
 
+**2.1.0 · [Audit de la bibliothèque](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque)** — Rechercher un jeu par AppID et comprendre pourquoi il est exclu de la file.
+
 ## Diagnostic sans connexion
 
 Choisissez **Diagnostics** sur l’écran de connexion. L’application contrôle les fichiers installés, la lecture de l’index de la bibliothèque Steam et le nombre de jeux actifs détectés localement. Elle affiche le délai de rotation. **Actualiser** relance ces vérifications. Aucune connexion au compte, ouverture du coffre ou mise en jeu n’est nécessaire. « Non vérifié » signifie que l’information manque.

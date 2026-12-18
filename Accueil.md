@@ -1,5 +1,7 @@
 [English](https://github.com/asalemo/idle-master-rust/wiki/Home) · [Téléchargements](https://github.com/asalemo/idle-master-rust/releases)
 
+**2.1.0 · [Audit de la bibliothèque](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque)** — Rechercher un jeu par AppID et comprendre pourquoi il est exclu de la file.
+
 ## Première utilisation
 
 [Quel fichier télécharger pour mon ordinateur ?](https://github.com/asalemo/idle-master-rust/wiki/Installer)

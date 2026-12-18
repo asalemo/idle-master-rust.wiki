@@ -18,7 +18,7 @@ To open the library directly next time, choose **Saved session**, enable **Read 
 
 When you choose **Remember on this device**, wait for the badge scan to finish. **Diagnostics** confirms when the session is saved and when Steam accepts it on a later visit.
 
-After the list loads, the progress bar tracks individual checks. Idle Master spaces out requests and checks up to 24 non-private games with unclear counters. **Diagnostics** shows confirmed counters, remaining unknowns and deferred checks. **Check counters** runs a full pass. Zero removes a game from the queue. Unreadable counts remain unknown and do not enter the total. Starting a pass rechecks missing counts only for selected games.
+After the list loads, the progress bar tracks individual checks. Idle Master spaces out requests and checks all non-private games with unclear counters. **Diagnostics** shows confirmed counters, remaining unknowns and deferred checks. **Check counters** runs a full pass. Zero removes a game from the queue. Unreadable counts remain unknown and do not enter the total. Starting a pass rechecks missing counts only for selected games.
 
 ## Privacy, recovery and errors
 
