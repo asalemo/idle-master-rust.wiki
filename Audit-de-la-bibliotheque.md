@@ -1,4 +1,4 @@
-[Accueil](https://github.com/asalemo/idle-master-rust/wiki/Accueil) · [English](https://github.com/asalemo/idle-master-rust/wiki/Library-audit) · [Version 2.1.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.1.0)
+[Accueil](https://github.com/asalemo/idle-master-rust/wiki/Accueil) · [English](https://github.com/asalemo/idle-master-rust/wiki/Library-audit) · [Version 2.2.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.2.0)
 
 ## Pourquoi un jeu manque-t-il dans la file ?
 
@@ -33,7 +33,7 @@ La bibliothèque regroupe les jeux trouvés par Idle Master. La file ne retient 
 
 - **Liste du compte indisponible. Résultats partiels.** La comparaison se limite aux badges et aux installations locales détectées. Réessayez **Inclure les jeux du compte** plus tard.
 - **Lignes de badge illisibles** indique combien de lignes n’ont pas pu être associées à un AppID fiable. Elles ne correspondent pas forcément à autant de jeux manquants.
-- La 2.1.0 poursuit les vérifications individuelles au-delà de 24 jeux. **Terminer avec ces résultats** conserve les résultats obtenus et reporte le reste. Steam peut ralentir les requêtes. L’application réessaie automatiquement dans certaines limites.
+- L’application poursuit les vérifications individuelles au-delà de 24 jeux. **Terminer avec ces résultats** conserve les résultats obtenus et reporte le reste. Steam peut ralentir les requêtes. L’application réessaie automatiquement dans certaines limites.
 - Le **Cache local des badges** est facultatif. Il conserve les compteurs individuels confirmés pendant dix minutes. **Vérifier les compteurs** relit les données sans utiliser ces valeurs.
 
 Si le jeu apparaît mais que le compteur ne baisse pas, consultez [Comprendre un blocage](https://github.com/asalemo/idle-master-rust/wiki/Diagnostics-FR) ou [Tester les cartes et la rotation](https://github.com/asalemo/idle-master-rust/wiki/Rotation-FR). Pour signaler une anomalie, indiquez la version, le système, le motif et, si vous le souhaitez, l’AppID. Ne partagez jamais vos cookies ni votre session Steam.

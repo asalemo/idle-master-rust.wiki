@@ -2,7 +2,9 @@
 
 # Troubleshoot a stalled game
 
-**2.1.0 · [Library audit](https://github.com/asalemo/idle-master-rust/wiki/Library-audit)** — Look up an AppID and find out why a game is missing from the queue.
+**2.2.0 · [Updates and rollback](https://github.com/asalemo/idle-master-rust/wiki/Updates)** — Enable automatic checks and learn which version starts if an update fails.
+
+**[Library audit](https://github.com/asalemo/idle-master-rust/wiki/Library-audit)** — Look up an AppID and find out why a game is missing from the queue.
 
 ## Diagnostics without signing in
 

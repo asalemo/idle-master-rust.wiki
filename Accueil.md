@@ -1,6 +1,8 @@
 [English](https://github.com/asalemo/idle-master-rust/wiki/Home) · [Téléchargements](https://github.com/asalemo/idle-master-rust/releases)
 
-**2.1.0 · [Audit de la bibliothèque](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque)** — Rechercher un jeu par AppID et comprendre pourquoi il est exclu de la file.
+**2.2.0 · [Mises à jour et retour arrière](https://github.com/asalemo/idle-master-rust/wiki/Mises-a-jour)** — Activer la recherche automatique et savoir quelle version démarre en cas d’échec.
+
+**[Audit de la bibliothèque](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque)** — Rechercher un jeu par AppID et comprendre pourquoi il est exclu de la file.
 
 ## Première utilisation
 

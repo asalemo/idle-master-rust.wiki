@@ -4,7 +4,7 @@
 
 ## Installation
 
-Sur la [page de la version 2.1.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.1.0), choisissez le paquet adapté à votre système. Comparez son empreinte au fichier `SHA256SUMS.txt` avec `Get-FileHash` sous Windows, `shasum -a 256` sous macOS ou `sha256sum` sous Linux. Cette version n’a pas de signature d’éditeur vérifiée. Suivez les règles de sécurité de votre système.
+Sur la [page de la version 2.2.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.2.0), choisissez le paquet adapté à votre système. Comparez son empreinte au fichier `SHA256SUMS.txt` avec `Get-FileHash` sous Windows, `shasum -a 256` sous macOS ou `sha256sum` sous Linux. Le manifeste de mise à jour est signé avec Ed25519. Le paquet Windows ne porte pas de signature Authenticode et l’application macOS n’est pas notariée. Suivez les règles de sécurité de votre système.
 
 **Installation classique**
 
@@ -22,12 +22,12 @@ Extrayez le ZIP ou le fichier tar.gz dans un nouveau dossier.
 
 En cas d’installation incomplète, extrayez à nouveau tous les fichiers ensemble et choisissez **Vérifier les fichiers**. Le contrôle vérifie la présence et la taille non nulle du moteur et de la bibliothèque Steamworks.
 
-**AppImage Linux x64.** Utilisez GTK 3, WebKitGTK 4.1, D-Bus et OpenSSL 3 sur le système hôte. Le coffre facultatif nécessite Secret Service. Après vérification du fichier, exécutez `chmod +x IdleMaster-2.1.0-linux-x64.AppImage` puis `./IdleMaster-2.1.0-linux-x64.AppImage`. Sans FUSE, ajoutez `--appimage-extract-and-run`. Ajoutez ensuite `--self-test` pour contrôler les bibliothèques et le moteur hors ligne sans ouvrir Steam. Les contrôles Debian 12 et Fedora 44 utilisent cette dernière commande.
+**AppImage Linux x64.** Utilisez GTK 3, WebKitGTK 4.1, D-Bus et OpenSSL 3 sur le système hôte. Le coffre facultatif nécessite Secret Service. Après vérification du fichier, exécutez `chmod +x IdleMaster-2.2.0-linux-x64.AppImage` puis `./IdleMaster-2.2.0-linux-x64.AppImage`. Sans FUSE, ajoutez `--appimage-extract-and-run`. Ajoutez ensuite `--self-test` pour contrôler les bibliothèques et le moteur hors ligne sans ouvrir Steam. Les contrôles Debian 12 et Fedora 44 utilisent cette dernière commande.
 
 ## Langue, affichage et mises à jour
 
 La roue dentée donne accès à dix langues. Le choix s’applique immédiatement. Au-delà de 100 jeux, les flèches permettent de changer de page. La recherche, la sélection des résultats et les totaux portent sur toute la liste. Un clic sur le jeu actif dans la barre du bas affiche sa page.
 
-Dans **Réglages → Mises à jour**, choisissez **Vérifier maintenant**. La vérification automatique est désactivée par défaut. Si vous l’activez, elle interroge GitHub une fois par ouverture, après la première lecture réussie des badges, sans transmettre vos données Steam. Seules les versions Rust stables pour votre système sont proposées. Cette version utilise un téléchargement manuel. Les préversions sont disponibles sur [GitHub](https://github.com/asalemo/idle-master-rust/releases).
+Dans **Réglages → Mises à jour**, choisissez **Vérifier maintenant**. La vérification automatique est désactivée par défaut. Si vous l’activez, elle interroge GitHub une fois par ouverture, après la première lecture réussie des badges, sans transmettre vos données Steam. Seules les versions Rust stables pour votre système sont proposées. Choisissez **Télécharger** et confirmez. Quittez quand la mise à jour est prête, puis rouvrez le même raccourci. Consultez le guide [Mises à jour et retour arrière](https://github.com/asalemo/idle-master-rust/wiki/Mises-a-jour). Les préversions sont disponibles sur [GitHub](https://github.com/asalemo/idle-master-rust/releases).
 
 [Connexion et confidentialité](https://github.com/asalemo/idle-master-rust/wiki/Connexion) · [Tester les cartes et la rotation](https://github.com/asalemo/idle-master-rust/wiki/Rotation-FR) · [Comprendre un blocage](https://github.com/asalemo/idle-master-rust/wiki/Diagnostics-FR)

@@ -1,4 +1,4 @@
-[Home](https://github.com/asalemo/idle-master-rust/wiki/Home) · [Français](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque) · [Version 2.1.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.1.0)
+[Home](https://github.com/asalemo/idle-master-rust/wiki/Home) · [Français](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque) · [Version 2.2.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.2.0)
 
 ## Why is a game missing from the queue?
 
@@ -33,7 +33,7 @@ The library shows games Idle Master found. The queue includes only eligible game
 
 - **Account list unavailable. Partial results.** The comparison covers badges and detected local installations. Try **Include account games** again later.
 - **Unreadable badge rows** counts rows that could not be matched to a reliable AppID. The number of missing games may differ.
-- Version 2.1.0 continues individual checks beyond 24 games. **Finish with current results** keeps completed checks and defers the rest. If Steam limits requests, the app retries automatically a limited number of times.
+- The app continues individual checks beyond 24 games. **Finish with current results** keeps completed checks and defers the rest. If Steam limits requests, the app retries automatically a limited number of times.
 - The optional **Local badge cache** keeps confirmed individual counts for ten minutes. **Check counters** reads fresh values.
 
 If the game appears but the count stays unchanged, see [Troubleshoot a stalled game](https://github.com/asalemo/idle-master-rust/wiki/Diagnostics) or [Verify cards and rotation](https://github.com/asalemo/idle-master-rust/wiki/Rotation). When reporting an issue, include the version, operating system, reason and optionally the AppID. Never share cookies or Steam session data.
