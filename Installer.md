@@ -4,7 +4,7 @@
 
 ## Installation
 
-Sur la [page de la version 2.2.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.2.0), choisissez le paquet adapté à votre système. Comparez son empreinte au fichier `SHA256SUMS.txt` avec `Get-FileHash` sous Windows, `shasum -a 256` sous macOS ou `sha256sum` sous Linux. Le manifeste de mise à jour est signé avec Ed25519. Le paquet Windows ne porte pas de signature Authenticode et l’application macOS n’est pas notariée. Suivez les règles de sécurité de votre système.
+Sur la [page de la version 2.3.1](https://github.com/asalemo/idle-master-rust/releases/tag/v2.3.1), choisissez le paquet adapté à votre système. Comparez son empreinte au fichier `SHA256SUMS.txt` avec `Get-FileHash` sous Windows, `shasum -a 256` sous macOS ou `sha256sum` sous Linux. Le manifeste de mise à jour est signé avec Ed25519. Le paquet Windows ne porte pas de signature Authenticode et l’application macOS n’est pas notariée. Suivez les règles de sécurité de votre système.
 
 **Installation classique**
 
@@ -22,7 +22,7 @@ Extrayez le ZIP ou le fichier tar.gz dans un nouveau dossier.
 
 En cas d’installation incomplète, extrayez à nouveau tous les fichiers ensemble et choisissez **Vérifier les fichiers**. Le contrôle vérifie la présence et la taille non nulle du moteur et de la bibliothèque Steamworks.
 
-**AppImage Linux x64.** Utilisez GTK 3, WebKitGTK 4.1, D-Bus et OpenSSL 3 sur le système hôte. Le coffre facultatif nécessite Secret Service. Après vérification du fichier, exécutez `chmod +x IdleMaster-2.2.0-linux-x64.AppImage` puis `./IdleMaster-2.2.0-linux-x64.AppImage`. Sans FUSE, ajoutez `--appimage-extract-and-run`. Ajoutez ensuite `--self-test` pour contrôler les bibliothèques et le moteur hors ligne sans ouvrir Steam. Les contrôles Debian 12 et Fedora 44 utilisent cette dernière commande.
+**AppImage Linux x64.** Utilisez GTK 3, WebKitGTK 4.1, D-Bus et OpenSSL 3 sur le système hôte. Le coffre facultatif nécessite Secret Service. Après vérification du fichier, exécutez `chmod +x IdleMaster-2.3.1-linux-x64.AppImage` puis `./IdleMaster-2.3.1-linux-x64.AppImage`. Sans FUSE, ajoutez `--appimage-extract-and-run`. Ajoutez ensuite `--self-test` pour contrôler les bibliothèques et le moteur hors ligne sans ouvrir Steam. Les contrôles Debian 12 et Fedora 44 utilisent cette dernière commande.
 
 ## Langue, affichage et mises à jour
 

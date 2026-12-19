@@ -1,8 +1,8 @@
-[Accueil](https://github.com/asalemo/idle-master-rust/wiki/Accueil) · [English](https://github.com/asalemo/idle-master-rust/wiki/Updates) · [Télécharger la 2.2.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.2.0)
+[Accueil](https://github.com/asalemo/idle-master-rust/wiki/Accueil) · [English](https://github.com/asalemo/idle-master-rust/wiki/Updates) · [Télécharger la 2.3.1](https://github.com/asalemo/idle-master-rust/releases/tag/v2.3.1)
 
 ## Activer la recherche automatique
 
-**La recherche est automatique si vous l’activez. Le téléchargement demande toujours votre accord.** Si vous utilisez encore la 2.1.0 ou une version antérieure, [installez la 2.2.0 manuellement](https://github.com/asalemo/idle-master-rust/wiki/Installer) une première fois. Les étapes suivantes s’appliquent aussi aux versions portables.
+**La recherche est automatique si vous l’activez. Le téléchargement demande toujours votre accord.** Si vous utilisez encore la 2.1.0 ou une version antérieure, [installez la 2.3.1 manuellement](https://github.com/asalemo/idle-master-rust/wiki/Installer) une première fois. Les étapes suivantes s’appliquent aussi aux versions portables.
 
 1. Cliquez sur la roue dentée et ouvrez **Réglages → Mises à jour**.
 2. Activez **Rechercher automatiquement les mises à jour**. Cette option est désactivée par défaut.

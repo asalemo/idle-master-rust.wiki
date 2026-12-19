@@ -2,9 +2,11 @@
 
 # Comprendre un blocage
 
-**2.2.0 · [Mises à jour et retour arrière](https://github.com/asalemo/idle-master-rust/wiki/Mises-a-jour)** — Activer la recherche automatique et savoir quelle version démarre en cas d’échec.
+**2.3.1 · [Catalogue et pochettes](https://github.com/asalemo/idle-master-rust/wiki/Catalogue-et-pochettes)** — Retrouver un jeu et comprendre pourquoi une icône remplace parfois la pochette.
 
-**[Audit de la bibliothèque](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque)** — Rechercher un jeu par AppID et comprendre pourquoi il est exclu de la file.
+**[Mises à jour et retour arrière](https://github.com/asalemo/idle-master-rust/wiki/Mises-a-jour)** — Activer la recherche automatique et savoir quelle version démarre en cas d’échec.
+
+**[Mes jeux Steam](https://github.com/asalemo/idle-master-rust/wiki/Audit-de-la-bibliotheque)** — Rechercher un jeu par AppID et comprendre pourquoi il est exclu de la file.
 
 ## Diagnostic sans connexion
 

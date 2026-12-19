@@ -1,8 +1,8 @@
-[Home](https://github.com/asalemo/idle-master-rust/wiki/Home) · [Français](https://github.com/asalemo/idle-master-rust/wiki/Mises-a-jour) · [Download 2.2.0](https://github.com/asalemo/idle-master-rust/releases/tag/v2.2.0)
+[Home](https://github.com/asalemo/idle-master-rust/wiki/Home) · [Français](https://github.com/asalemo/idle-master-rust/wiki/Mises-a-jour) · [Download 2.3.1](https://github.com/asalemo/idle-master-rust/releases/tag/v2.3.1)
 
 ## Enable automatic checks
 
-**Checks are automatic once enabled. Downloads always require your approval.** If you use 2.1.0 or earlier, [install 2.2.0 manually](https://github.com/asalemo/idle-master-rust/wiki/Install) once. The steps below also apply to portable builds.
+**Checks are automatic once enabled. Downloads always require your approval.** If you use 2.1.0 or earlier, [install 2.3.1 manually](https://github.com/asalemo/idle-master-rust/wiki/Install) once. The steps below also apply to portable builds.
 
 1. Click the gear icon and open **Settings → Updates**.
 2. Enable **Automatically check for updates**. This option is off by default.
